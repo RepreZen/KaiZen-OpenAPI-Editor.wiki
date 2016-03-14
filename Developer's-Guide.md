@@ -28,3 +28,4 @@ Click on `Local...` and select the folder `SwagEdit/com.reprezen.swagedit.reposi
 You can now select and install SwagEdit from the Eclipse update manager.
 
 # SwagEdit Architecture
+![swagedit architecture](https://cloud.githubusercontent.com/assets/644582/13757113/5570c310-e9f9-11e5-9970-0b931e1ed090.png)
