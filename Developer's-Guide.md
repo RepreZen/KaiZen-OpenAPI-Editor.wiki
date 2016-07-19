@@ -12,8 +12,8 @@ Open Eclipse and select `File > Import... > Maven > Existing Maven Project` and 
 This will put the project SwagEdit into your current workspace. 
 
 ## Launch from development Eclipse as Eclipse Application
-From your Eclipse IDE with SwagEdit sources, open the "Launch configurations..." dialog, then right-click on the "Eclipse Application" located in the left side and choose "New". Make sure that SwagEdit plugins are included to the configuration, for example, you can select the "All workspace and enabled target plag-ins" in the "Plug-ins" tab.
-
+From your Eclipse IDE with SwagEdit sources, open the "Launch configurations..." dialog, then right-click on the "Eclipse Application" located in the left side and choose "New". 
+Make sure that SwagEdit plugins are included to the configuration, for example, you can select the "All workspace and enabled target plag-ins" in the "Plug-ins" tab:
 
 ## Build a local update site from sources
 
